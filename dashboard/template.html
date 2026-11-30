@@ -155,13 +155,13 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "30.11.2026, 10:15 Uhr",
+  stand: "30.11.2026, 11:15 Uhr",
   heute: "Montag, 30. November 2026",
 
   umsatzKpis: [
     { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.523.675 €", hint: "Oktober: 302.016 € · November: 63.244 €" },
-    { cls: "c2", label: "Rohertrag 2026", value: "1.504.848 €", hint: "60 % vom Umsatz · November: 132.276 €" },
-    { cls: "c4", label: "Aufträge 2026", value: "202", hint: "Ø 12.493 € netto · 11 Aufträge noch ohne Preis in Reonic" }
+    { cls: "c2", label: "Rohertrag 2026", value: "1.515.710 €", hint: "60 % vom Umsatz · November: 143.137 €" },
+    { cls: "c4", label: "Aufträge 2026", value: "203", hint: "Ø 12.432 € netto · 12 Aufträge noch ohne Preis in Reonic" }
   ],
   umsatzSerien: [
     { name: "Umsatz (netto)", farbe: "var(--s1)" },
@@ -178,14 +178,14 @@ const DATA = {
     { label: "Aug", werte: [156, 93] },
     { label: "Sep", werte: [207, 121] },
     { label: "Okt", werte: [302, 190] },
-    { label: "Nov", werte: [63, 132], laufend: true }
+    { label: "Nov", werte: [63, 143], laufend: true }
   ],
   umsatzEinheit: "T€",
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-    { cls: "c1", label: "Angebote versendet", value: "28", hint: "KW 45: 1 · KW 46: 1 · KW 47: 11 · KW 48: 15 · KW 49: 0" },
-    { cls: "c2", label: "Aufträge gewonnen", value: "15", hint: "2026 gesamt: 202" },
+    { cls: "c1", label: "Angebote versendet", value: "29", hint: "KW 45: 1 · KW 46: 1 · KW 47: 11 · KW 48: 15 · KW 49: 1" },
+    { cls: "c2", label: "Aufträge gewonnen", value: "16", hint: "2026 gesamt: 203" },
     { cls: "c3", label: "Montagen abgeschlossen", value: "16", hint: "davon 1 am Do 26.11. · 2 am Mi 25.11. · 4 am Do 19.11. · 1 am Di 17.11. · 3 am Mo 16.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
   ],
@@ -202,16 +202,16 @@ const DATA = {
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
     { label: "KW 47", sub: "ab 16.11.", werte: [11, 8] },
     { label: "KW 48", sub: "ab 23.11.", werte: [15, 3] },
-    { label: "KW 49", sub: "ab 30.11.", werte: [0, 0], laufend: true }
+    { label: "KW 49", sub: "ab 30.11.", werte: [1, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-      { label: "Angebote versendet – KW 49", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.20,
-        status: "🚀 Neue Woche – KW 48 endete mit 15 von 8 Angeboten" },
-      { label: "Aufträge signiert – KW 49", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.20,
-        status: "🚀 Neue Woche – KW 48 brachte 5 von 5 Aufträgen" },
+      { label: "Angebote versendet – KW 49", ist: 1, ziel: 8, anzeige: "1", zielText: "/ 8", soll: 0.20,
+        status: "📊 1 von 8 Angeboten – Montagvormittag, Soll liegt bei 1,6" },
+      { label: "Aufträge signiert – KW 49", ist: 1, ziel: 5, anzeige: "1", zielText: "/ 5", soll: 0.20,
+        status: "💪 1 von 5 Aufträgen – genau auf der Linie" },
       { label: "Umsatz November", ist: 63244, ziel: 250000, anzeige: "63.244 €", zielText: "/ 250 T€", soll: 1.00,
         status: "📈 25 % vom Monatsziel – letzter Novembertag, 186,8 T€ fehlen" },
       { label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.92,
@@ -219,7 +219,7 @@ const DATA = {
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
-      "⚡ 202 Anlagen in 2026",
+      "⚡ 203 Anlagen in 2026",
       "🚀 Oktober: 302 T€ – bester Monat seit April"
     ]
   },
@@ -249,13 +249,13 @@ const DATA = {
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 24 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 22 Termine in den nächsten 3 Wochen",
       termine: [
-        { when: "Mo 30.11. 11:00", what: "Besichtigung Stefan Lacher – 1220 Wien" },
         { when: "Mo 30.11. 13:30", what: "Besichtigung Günther Brandl – Zöbing" },
         { when: "Mo 30.11. 16:00", what: "Besichtigung Nicola Schmögl" },
         { when: "Di 01.12. 08:30", what: "Besichtigung Erich Bauernhofer – Drösing" },
-        { when: "Di 01.12. 10:30", what: "Besichtigung Heinz Nemec – Strasshof" }
+        { when: "Di 01.12. 10:30", what: "Besichtigung Heinz Nemec – Strasshof" },
+        { when: "Di 01.12. 15:00", what: "Besichtigung Marius Priestersberger – 1030 Wien" }
       ]
     }
   ],
