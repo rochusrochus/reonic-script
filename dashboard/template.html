@@ -155,11 +155,11 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "30.11.2026, 17:15 Uhr",
-  heute: "Montag, 30. November 2026",
+  stand: "01.12.2026, 06:15 Uhr",
+  heute: "Dienstag, 1. Dezember 2026",
 
   umsatzKpis: [
-    { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.523.675 €", hint: "Oktober: 302.016 € · November: 63.244 €" },
+    { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.523.675 €", hint: "November abgeschlossen: 63.244 € · Dezember: noch kein Umsatz" },
     { cls: "c2", label: "Rohertrag 2026", value: "1.527.629 €", hint: "61 % vom Umsatz · November: 155.057 €" },
     { cls: "c4", label: "Aufträge 2026", value: "204", hint: "Ø 12.371 € netto · 13 Aufträge noch ohne Preis in Reonic" }
   ],
@@ -178,7 +178,8 @@ const DATA = {
     { label: "Aug", werte: [156, 93] },
     { label: "Sep", werte: [207, 121] },
     { label: "Okt", werte: [302, 190] },
-    { label: "Nov", werte: [63, 155], laufend: true }
+    { label: "Nov", werte: [63, 155] },
+    { label: "Dez", werte: [0, 0], laufend: true }
   ],
   umsatzEinheit: "T€",
 
@@ -208,14 +209,14 @@ const DATA = {
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-      { label: "Angebote versendet – KW 49", ist: 2, ziel: 8, anzeige: "2", zielText: "/ 8", soll: 0.20,
-        status: "📈 2 von 8 Angeboten – am Montag schon über der Linie von 1,6" },
-      { label: "Aufträge signiert – KW 49", ist: 2, ziel: 5, anzeige: "2", zielText: "/ 5", soll: 0.20,
-        status: "🚀 2 von 5 Aufträgen – am Montag schon über der Linie" },
-      { label: "Umsatz November", ist: 63244, ziel: 250000, anzeige: "63.244 €", zielText: "/ 250 T€", soll: 1.00,
-        status: "📈 25 % vom Monatsziel – letzter Novembertag, 186,8 T€ fehlen" },
+      { label: "Angebote versendet – KW 49", ist: 2, ziel: 8, anzeige: "2", zielText: "/ 8", soll: 0.40,
+        status: "📊 2 von 8 Angeboten – 1,2 unter der Linie von 3,2" },
+      { label: "Aufträge signiert – KW 49", ist: 2, ziel: 5, anzeige: "2", zielText: "/ 5", soll: 0.40,
+        status: "🎯 2 von 5 Aufträgen – genau auf der Linie" },
+      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.03,
+        status: "🌱 Dezember beginnt – am ersten Tag noch kein Umsatz verbucht" },
       { label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.92,
-        status: "🎯 84 % vom Jahresziel – 221,5 T€ unter der goldenen Linie" }
+        status: "🎯 84 % vom Jahresziel – 229,7 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -249,7 +250,7 @@ const DATA = {
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 21 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 22 Termine in den nächsten 3 Wochen",
       termine: [
         { when: "Di 01.12. 08:30", what: "Besichtigung Erich Bauernhofer – Drösing" },
         { when: "Di 01.12. 10:30", what: "Besichtigung Heinz Nemec – Strasshof" },
