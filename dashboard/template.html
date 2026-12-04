@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "03.12.2026, 17:15 Uhr",
-  heute: "Donnerstag, 3. Dezember 2026",
+  stand: "04.12.2026, 06:15 Uhr",
+  heute: "Freitag, 4. Dezember 2026",
 
   umsatzKpis: [
     { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.523.675 €", hint: "November abgeschlossen: 63.244 € · Dezember: noch kein Umsatz" },
@@ -185,7 +185,7 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-    { cls: "c1", label: "Angebote versendet", value: "39", hint: "KW 45: 1 · KW 46: 1 · KW 47: 11 · KW 48: 15 · KW 49: 11" },
+    { cls: "c1", label: "Angebote versendet", value: "39", hint: "KW 45: 1 · KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 12" },
     { cls: "c2", label: "Aufträge gewonnen", value: "16", hint: "2026 gesamt: 204" },
     { cls: "c3", label: "Montagen abgeschlossen", value: "16", hint: "davon 1 am Do 26.11. · 2 am Mi 25.11. · 4 am Do 19.11. · 1 am Di 17.11. · 3 am Mo 16.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
@@ -202,21 +202,21 @@ const DATA = {
     { label: "KW 45", sub: "ab 02.11.", werte: [1, 0] },
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
     { label: "KW 47", sub: "ab 16.11.", werte: [11, 8] },
-    { label: "KW 48", sub: "ab 23.11.", werte: [15, 3] },
-    { label: "KW 49", sub: "ab 30.11.", werte: [11, 0], laufend: true }
+    { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
+    { label: "KW 49", sub: "ab 30.11.", werte: [12, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-      { label: "Angebote versendet – KW 49", ist: 11, ziel: 8, anzeige: "11", zielText: "/ 8", soll: 0.80,
-        status: "🎉 11 von 8 Angeboten – Wochenziel um 3 übertroffen" },
-      { label: "Aufträge signiert – KW 49", ist: 2, ziel: 5, anzeige: "2", zielText: "/ 5", soll: 0.80,
-        status: "⚠️ 2 von 5 Aufträgen – zwei unter der Linie von 4" },
-      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.10,
-        status: "🌱 Noch kein Dezember-Umsatz verbucht – Linie steht bei 24 T€" },
-      { label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.92,
-        status: "🎯 84 % vom Jahresziel – 246,2 T€ unter der goldenen Linie" }
+      { label: "Angebote versendet – KW 49", ist: 12, ziel: 8, anzeige: "12", zielText: "/ 8", soll: 1.00,
+        status: "🎉 12 von 8 Angeboten – Wochenziel um 4 übertroffen" },
+      { label: "Aufträge signiert – KW 49", ist: 2, ziel: 5, anzeige: "2", zielText: "/ 5", soll: 1.00,
+        status: "⚠️ 2 von 5 Aufträgen – drei unter der Linie von 5" },
+      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.13,
+        status: "🌱 Noch kein Dezember-Umsatz verbucht – Linie steht bei 32 T€" },
+      { label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.93,
+        status: "🎯 84 % vom Jahresziel – 254,4 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -228,9 +228,8 @@ const DATA = {
   termineTabs: [
     {
       name: "Montageteam A",
-      hinweis: "Montagen · 5 von 10 Arbeitstagen belegt",
+      hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
       termine: [
-        { when: "Mi 02.–Do 03.12.", what: "Kristian Mayrhauser – Ebreichsdorf", flag: "vorläufig" },
         { when: "Mi 09.–Do 10.12.", what: "Friedrich Frühwirth – 1210 Wien", flag: "vorläufig" },
         { when: "Mo 14.–Di 15.12.", what: "Helga Ottendorfer – 1220 Wien", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Martin Zöberer – 1220 Wien", flag: "vorläufig" }
@@ -238,18 +237,18 @@ const DATA = {
     },
     {
       name: "Montageteam B",
-      hinweis: "Montagen · 8 von 10 Arbeitstagen belegt",
+      hinweis: "Montagen · 7 von 10 Arbeitstagen belegt",
       termine: [
-        { when: "Do 03.12.", what: "Christoph Liebert – 1220 Wien", flag: "vorläufig" },
         { when: "Mo 07.12.", what: "Christoph Liebert – 1220 Wien", flag: "vorläufig" },
         { when: "Mi 09.–Do 10.12.", what: "Ronny Irschik – Kittsee", flag: "vorläufig" },
         { when: "Mo 14.–Di 15.12.", what: "Nina Schweiger – 1140 Wien", flag: "vorläufig" },
-        { when: "Mi 16.–Do 17.12.", what: "Benjamin Fetty – Schwechat", flag: "vorläufig" }
+        { when: "Mi 16.–Do 17.12.", what: "Benjamin Fetty – Schwechat", flag: "vorläufig" },
+        { when: "Mo 21.–Di 22.12.", what: "Patrick Fercsak – 1210 Wien", flag: "vorläufig" }
       ]
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 19 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 20 Termine in den nächsten 3 Wochen",
       termine: [
         { when: "Mi 09.12. 09:30", what: "Besichtigung Gerhard Bartosch – Perchtoldsdorf" },
         { when: "Mi 09.12. 11:30", what: "Besichtigung Sylvia Chelli – Siebenhaus" },
