@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "08.12.2026, 17:15 Uhr",
-  heute: "Dienstag, 8. Dezember 2026 · Feiertag",
+  stand: "09.12.2026, 06:15 Uhr",
+  heute: "Mittwoch, 9. Dezember 2026",
 
   umsatzKpis: [
     { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.523.675 €", hint: "November abgeschlossen: 63.244 € · Dezember: noch kein Umsatz" },
@@ -185,7 +185,7 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-    { cls: "c1", label: "Angebote versendet", value: "38", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 12 · KW 50: 0" },
+    { cls: "c1", label: "Angebote versendet", value: "37", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 0" },
     { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 204" },
     { cls: "c3", label: "Montagen abgeschlossen", value: "16", hint: "davon 1 am Do 26.11. · 2 am Mi 25.11. · 4 am Do 19.11. · 1 am Di 17.11. · 3 am Mo 16.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
@@ -202,21 +202,21 @@ const DATA = {
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
     { label: "KW 47", sub: "ab 16.11.", werte: [11, 8] },
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
-    { label: "KW 49", sub: "ab 30.11.", werte: [12, 0] },
+    { label: "KW 49", sub: "ab 30.11.", werte: [11, 0] },
     { label: "KW 50", sub: "ab 07.12.", werte: [0, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-      { label: "Angebote versendet – KW 50", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.25,
-        status: "🌱 Feiertag – noch kein Angebot in KW 50, die Linie steht bei 2" },
-      { label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.25,
-        status: "⚠️ Feiertag – noch kein Auftrag in KW 50, die Linie steht bei 1,3" },
-      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.26,
-        status: "⚠️ Acht Tage ohne Dezember-Umsatz – Linie steht bei 64 T€" },
+      { label: "Angebote versendet – KW 50", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.5,
+        status: "🌱 Erster Arbeitstag nach dem Feiertag – die Linie steht bei 4" },
+      { label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.5,
+        status: "⚠️ Noch kein Auftrag in KW 50, die Linie steht bei 2,5" },
+      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.29,
+        status: "⚠️ Neun Tage ohne Dezember-Umsatz – Linie steht bei 73 T€" },
       { label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.94,
-        status: "🎯 84 % vom Jahresziel – 287,3 T€ unter der goldenen Linie" }
+        status: "🎯 84 % vom Jahresziel – 295,5 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
