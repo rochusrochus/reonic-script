@@ -155,7 +155,7 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "09.12.2026, 11:15 Uhr",
+  stand: "09.12.2026, 12:15 Uhr",
   heute: "Mittwoch, 9. Dezember 2026",
 
   umsatzKpis: [
@@ -185,7 +185,7 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-    { cls: "c1", label: "Angebote versendet", value: "37", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 0" },
+    { cls: "c1", label: "Angebote versendet", value: "38", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 1" },
     { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 204" },
     { cls: "c3", label: "Montagen abgeschlossen", value: "18", hint: "davon 2 am Mi 02.12. · 1 am Do 26.11. · 2 am Mi 25.11. · 4 am Do 19.11. · 1 am Di 17.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
@@ -203,14 +203,14 @@ const DATA = {
     { label: "KW 47", sub: "ab 16.11.", werte: [11, 8] },
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 2] },
-    { label: "KW 50", sub: "ab 07.12.", werte: [0, 0], laufend: true }
+    { label: "KW 50", sub: "ab 07.12.", werte: [1, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-      { label: "Angebote versendet – KW 50", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.5,
-        status: "🌱 Erster Arbeitstag nach dem Feiertag – die Linie steht bei 4" },
+      { label: "Angebote versendet – KW 50", ist: 1, ziel: 8, anzeige: "1", zielText: "/ 8", soll: 0.5,
+        status: "💪 Erstes Angebot der Woche – noch 3 bis zur goldenen Linie bei 4" },
       { label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.5,
         status: "⚠️ Noch kein Auftrag in KW 50, die Linie steht bei 2,5" },
       { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.29,
@@ -248,13 +248,13 @@ const DATA = {
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 20 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 18 Termine in den nächsten 3 Wochen",
       termine: [
-        { when: "Mi 09.12. 09:30", what: "Besichtigung Gerhard Bartosch – Perchtoldsdorf" },
-        { when: "Mi 09.12. 11:30", what: "Besichtigung Sylvia Chelli – Siebenhaus" },
         { when: "Mi 09.12. 14:00", what: "Besichtigung Helmut Preiner – Breitenau" },
         { when: "Mi 09.12. 16:00", what: "Besichtigung Emil Paul – Bad Fischau" },
-        { when: "Do 10.12. 08:30", what: "Besichtigung Andreas Schaller – Weitersfeld" }
+        { when: "Do 10.12. 08:30", what: "Besichtigung Andreas Schaller – Weitersfeld" },
+        { when: "Do 10.12. 10:30", what: "Besichtigung Joachim Amon – Pfaffendorf" },
+        { when: "Fr 11.12. 10:30", what: "Besichtigung Michael Mandl – 1220 Wien" }
       ]
     }
   ],
