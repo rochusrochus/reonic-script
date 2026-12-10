@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "09.12.2026, 17:15 Uhr",
-  heute: "Mittwoch, 9. Dezember 2026",
+  stand: "10.12.2026, 06:15 Uhr",
+  heute: "Donnerstag, 10. Dezember 2026",
 
   umsatzKpis: [
     { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.523.675 €", hint: "November abgeschlossen: 63.244 € · Dezember: noch kein Umsatz" },
@@ -186,7 +186,7 @@ const DATA = {
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
     { cls: "c1", label: "Angebote versendet", value: "40", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 3" },
-    { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 204" },
+    { cls: "c2", label: "Aufträge gewonnen", value: "13", hint: "2026 gesamt: 204" },
     { cls: "c3", label: "Montagen abgeschlossen", value: "18", hint: "davon 2 am Mi 02.12. · 1 am Do 26.11. · 2 am Mi 25.11. · 4 am Do 19.11. · 1 am Di 17.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
   ],
@@ -209,14 +209,14 @@ const DATA = {
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-      { label: "Angebote versendet – KW 50", ist: 3, ziel: 8, anzeige: "3", zielText: "/ 8", soll: 0.5,
-        status: "💪 Drei Angebote heute – nur noch 1 bis zur goldenen Linie bei 4" },
-      { label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.5,
-        status: "⚠️ Noch kein Auftrag in KW 50, die Linie steht bei 2,5" },
-      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.29,
-        status: "⚠️ Neun Tage ohne Dezember-Umsatz – Linie steht bei 73 T€" },
+      { label: "Angebote versendet – KW 50", ist: 3, ziel: 8, anzeige: "3", zielText: "/ 8", soll: 0.75,
+        status: "💪 3 von 8 – noch 3 bis zur goldenen Linie bei 6" },
+      { label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.75,
+        status: "⚠️ Noch kein Auftrag in KW 50, die Linie steht bei 3,8" },
+      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.32,
+        status: "⚠️ Zehn Tage ohne Dezember-Umsatz – Linie steht bei 81 T€" },
       { label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.94,
-        status: "🎯 84 % vom Jahresziel – 295,5 T€ unter der goldenen Linie" }
+        status: "🎯 84 % vom Jahresziel – 303,7 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -228,19 +228,20 @@ const DATA = {
   termineTabs: [
     {
       name: "Montageteam A",
-      hinweis: "Montagen · 6 von 10 Arbeitstagen belegt",
+      hinweis: "Montagen · 5 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mi 09.–Do 10.12.", what: "Friedrich Frühwirth – 1210 Wien", flag: "vorläufig" },
         { when: "Mo 14.–Di 15.12.", what: "Helga Ottendorfer – 1220 Wien", flag: "vorläufig" },
+        { when: "Di 15.12.", what: "Kerstin Herrström – 1170 Wien", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Martin Zöberer – 1220 Wien", flag: "vorläufig" }
       ]
     },
     {
       name: "Montageteam B",
-      hinweis: "Montagen · 7 von 10 Arbeitstagen belegt",
+      hinweis: "Montagen · 8 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mi 09.–Do 10.12.", what: "Ronny Irschik – Kittsee", flag: "vorläufig" },
-        { when: "Mo 14.12.", what: "Christoph Liebert – 1220 Wien", flag: "vorläufig" },
+        { when: "Mo 14.–Di 15.12.", what: "Christoph Liebert – 1220 Wien", flag: "vorläufig" },
         { when: "Mi 16.–Do 17.12.", what: "Benjamin Fetty – Schwechat", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Patrick Fercsak – 1210 Wien", flag: "vorläufig" },
         { when: "Mi 23.12. 08:30", what: "Margarete Zodl – 1210 Wien", flag: "vorläufig" }
