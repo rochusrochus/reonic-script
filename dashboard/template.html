@@ -155,7 +155,7 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "11.12.2026, 13:15 Uhr",
+  stand: "11.12.2026, 14:15 Uhr",
   heute: "Freitag, 11. Dezember 2026",
 
   umsatzKpis: [
@@ -185,7 +185,7 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "42", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 5" },
+        { cls: "c1", label: "Angebote versendet", value: "44", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 7" },
     { cls: "c2", label: "Aufträge gewonnen", value: "13", hint: "2026 gesamt: 204" },
     { cls: "c3", label: "Montagen abgeschlossen", value: "21", hint: "davon 1 am Do 10.12. · 1 am Mo 07.12. · 2 am Mi 02.12. · 1 am Di 01.12. · 1 am Do 26.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
@@ -203,14 +203,14 @@ const DATA = {
     { label: "KW 47", sub: "ab 16.11.", werte: [11, 8] },
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
-        { label: "KW 50", sub: "ab 07.12.", werte: [5, 2], laufend: true }
+        { label: "KW 50", sub: "ab 07.12.", werte: [7, 2], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 50", ist: 5, ziel: 8, anzeige: "5", zielText: "/ 8", soll: 1,
-          status: "⚠️ 5 von 8 – KW 50 endet heute, die goldene Linie steht bei 8" },
+        { label: "Angebote versendet – KW 50", ist: 7, ziel: 8, anzeige: "7", zielText: "/ 8", soll: 1,
+          status: "💪 7 von 8 – nur noch 1 Angebot bis zur goldenen Linie" },
 { label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 1,
 status: "⚠️ Kein einziger Auftrag in KW 50 – die Linie steht bei 5" },
 { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.35,
