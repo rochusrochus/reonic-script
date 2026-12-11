@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "10.12.2026, 17:15 Uhr",
-  heute: "Donnerstag, 10. Dezember 2026",
+  stand: "11.12.2026, 06:15 Uhr",
+  heute: "Freitag, 11. Dezember 2026",
 
   umsatzKpis: [
     { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.523.675 €", hint: "November abgeschlossen: 63.244 € · Dezember: noch kein Umsatz" },
@@ -209,14 +209,14 @@ const DATA = {
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-      { label: "Angebote versendet – KW 50", ist: 4, ziel: 8, anzeige: "4", zielText: "/ 8", soll: 0.75,
-        status: "💪 4 von 8 – nur noch 2 bis zur goldenen Linie bei 6" },
-      { label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.75,
-        status: "⚠️ Noch kein Auftrag in KW 50, die Linie steht bei 3,8" },
-      { label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.32,
-        status: "⚠️ Zehn Tage ohne Dezember-Umsatz – Linie steht bei 81 T€" },
-      { label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.94,
-        status: "🎯 84 % vom Jahresziel – 303,7 T€ unter der goldenen Linie" }
+{ label: "Angebote versendet – KW 50", ist: 4, ziel: 8, anzeige: "4", zielText: "/ 8", soll: 1,
+status: "⚠️ 4 von 8 – KW 50 endet heute, die goldene Linie steht bei 8" },
+{ label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 1,
+status: "⚠️ Kein einziger Auftrag in KW 50 – die Linie steht bei 5" },
+{ label: "Umsatz Dezember", ist: 0, ziel: 250000, anzeige: "0 €", zielText: "/ 250 T€", soll: 0.35,
+status: "⚠️ Elf Tage ohne Dezember-Umsatz – Linie steht bei 88,7 T€" },
+{ label: "Umsatz Jahresziel 2026", ist: 2523675, ziel: 3000000, anzeige: "2,52 Mio", zielText: "/ 3,0 Mio €", soll: 0.95,
+status: "🎯 84 % vom Jahresziel – 311,9 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -228,9 +228,8 @@ const DATA = {
   termineTabs: [
     {
       name: "Montageteam A",
-      hinweis: "Montagen · 5 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
       termine: [
-        { when: "Mi 09.–Do 10.12.", what: "Friedrich Frühwirth – 1210 Wien", flag: "vorläufig" },
         { when: "Mo 14.–Di 15.12.", what: "Helga Ottendorfer – 1220 Wien", flag: "vorläufig" },
         { when: "Di 15.12.", what: "Kerstin Herrström – 1170 Wien", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Martin Zöberer – 1220 Wien", flag: "vorläufig" }
@@ -238,9 +237,8 @@ const DATA = {
     },
     {
       name: "Montageteam B",
-      hinweis: "Montagen · 8 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 7 von 10 Arbeitstagen belegt",
       termine: [
-        { when: "Mi 09.–Do 10.12.", what: "Ronny Irschik – Kittsee", flag: "vorläufig" },
         { when: "Mo 14.–Di 15.12.", what: "Christoph Liebert – 1220 Wien", flag: "vorläufig" },
         { when: "Mi 16.–Do 17.12.", what: "Benjamin Fetty – Schwechat", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Patrick Fercsak – 1210 Wien", flag: "vorläufig" },
@@ -251,11 +249,11 @@ const DATA = {
       name: "Büro",
       hinweis: "Besichtigungen · 14 Termine in den nächsten 3 Wochen",
       termine: [
-        { when: "Fr 11.12. 10:30", what: "Besichtigung Michael Mandl – 1220 Wien" },
-        { when: "Fr 11.12. 12:30", what: "Besichtigung Mike Rath – Schwechat" },
-        { when: "Mo 14.12. 15:00", what: "Besichtigung Sebastian Bak" },
-        { when: "Di 15.12. 13:00", what: "Besichtigung Furkan Yilmaz – Gramatneusiedl" },
-        { when: "Di 15.12. 16:00", what: "Besichtigung Ahmet Arifovic – Bruckneudorf" }
+{ when: "Fr 11.12. 10:30", what: "Besichtigung Michael Mandl – 1220 Wien" },
+{ when: "Mo 14.12. 15:00", what: "Besichtigung Sebastian Bak" },
+{ when: "Mo 14.12. 16:15", what: "Besichtigung Mike Rath – Schwechat" },
+{ when: "Di 15.12. 13:00", what: "Besichtigung Furkan Yilmaz – Gramatneusiedl" },
+{ when: "Di 15.12. 16:00", what: "Besichtigung Ahmet Arifovic – Bruckneudorf" }
       ]
     }
   ],
