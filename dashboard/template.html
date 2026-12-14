@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "11.12.2026, 17:15 Uhr",
-  heute: "Freitag, 11. Dezember 2026",
+  stand: "14.12.2026, 06:15 Uhr",
+  heute: "Montag, 14. Dezember 2026",
 
   umsatzKpis: [
         { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.531.061 €", hint: "November abgeschlossen: 63.244 € · Dezember: 1 Auftrag am 04.12." },
@@ -185,9 +185,9 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "45", hint: "KW 46: 1 · KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 8" },
-        { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 205" },
-        { cls: "c3", label: "Montagen abgeschlossen", value: "22", hint: "davon 2 am Do 10.12. · 1 am Mo 07.12. · 2 am Mi 02.12. · 1 am Di 01.12. · 1 am Do 26.11." },
+        { cls: "c1", label: "Angebote versendet", value: "44", hint: "KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 8" },
+        { cls: "c2", label: "Aufträge gewonnen", value: "13", hint: "2026 gesamt: 205" },
+        { cls: "c3", label: "Montagen abgeschlossen", value: "17", hint: "davon 2 am Do 10.12. · 1 am Mo 07.12. · 2 am Mi 02.12. · 1 am Di 01.12. · 1 am Do 26.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
   ],
   auftragSerien: [
@@ -195,7 +195,6 @@ const DATA = {
     { name: "Montagen abgeschlossen", farbe: "var(--s2)" }
   ],
   auftragWochen: [
-    { label: "KW 42", sub: "ab 12.10.", werte: [17, 5] },
     { label: "KW 43", sub: "ab 19.10.", werte: [8, 7] },
     { label: "KW 44", sub: "ab 26.10.", werte: [7, 3] },
     { label: "KW 45", sub: "ab 02.11.", werte: [1, 0] },
@@ -203,20 +202,21 @@ const DATA = {
     { label: "KW 47", sub: "ab 16.11.", werte: [11, 8] },
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
-        { label: "KW 50", sub: "ab 07.12.", werte: [8, 3], laufend: true }
+        { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
+        { label: "KW 51", sub: "ab 14.12.", werte: [0, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 50", ist: 8, ziel: 8, anzeige: "8", zielText: "/ 8", soll: 1,
-          status: "🎯 8 von 8 – Wochenziel erreicht, vier Angebote allein heute" },
-{ label: "Aufträge signiert – KW 50", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 1,
-status: "⚠️ Kein einziger Auftrag in KW 50 – die Linie steht bei 5" },
-        { label: "Umsatz Dezember", ist: 7386, ziel: 250000, anzeige: "7.386 €", zielText: "/ 250 T€", soll: 0.35,
-          status: "⚠️ Erster Dezember-Auftrag: 7,4 T€ – die Linie steht bei 88,7 T€" },
+        { label: "Angebote versendet – KW 51", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.2,
+          status: "⚠️ Neue Woche, noch kein Angebot – die Linie steht bei 1,6" },
+        { label: "Aufträge signiert – KW 51", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.2,
+          status: "⚠️ Noch kein Auftrag in KW 51 – die Linie steht bei 1" },
+        { label: "Umsatz Dezember", ist: 7386, ziel: 250000, anzeige: "7.386 €", zielText: "/ 250 T€", soll: 0.45,
+          status: "⚠️ Dezember bei 7,4 T€ – die Linie steht schon bei 112,9 T€" },
         { label: "Umsatz Jahresziel 2026", ist: 2531061, ziel: 3000000, anzeige: "2,53 Mio", zielText: "/ 3,0 Mio €", soll: 0.95,
-          status: "🎯 84 % vom Jahresziel – 304,6 T€ unter der goldenen Linie" }
+          status: "🎯 84 % vom Jahresziel – 329,2 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -232,7 +232,8 @@ hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mo 14.–Di 15.12.", what: "Martin Zöberer – 1220 Wien", flag: "vorläufig" },
         { when: "Di 15.12.", what: "Kerstin Herrström – 1170 Wien", flag: "vorläufig" },
-        { when: "Mo 21.–Di 22.12.", what: "Helga Ottendorfer – 1220 Wien", flag: "vorläufig" }
+        { when: "Mo 21.–Di 22.12.", what: "Helga Ottendorfer – 1220 Wien", flag: "vorläufig" },
+        { when: "Mo 04.–Di 05.01.", what: "Elfi Stark – Gerasdorf bei Wien", flag: "vorläufig" }
       ]
     },
     {
@@ -247,7 +248,7 @@ hinweis: "Montagen · 7 von 10 Arbeitstagen belegt",
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 13 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 14 Termine in den nächsten 3 Wochen",
       termine: [
         { when: "Mo 14.12. 15:00", what: "Besichtigung Sebastian Bak" },
         { when: "Mo 14.12. 16:15", what: "Besichtigung Mike Rath – Schwechat" },
