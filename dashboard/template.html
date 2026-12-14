@@ -159,9 +159,9 @@ const DATA = {
   heute: "Montag, 14. Dezember 2026",
 
   umsatzKpis: [
-        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.531.061 €", hint: "November abgeschlossen: 63.244 € · Dezember: 1 Auftrag am 04.12." },
-        { cls: "c2", label: "Rohertrag 2026", value: "1.531.746 €", hint: "61 % vom Umsatz · November: 155.057 €" },
-        { cls: "c4", label: "Aufträge 2026", value: "205", hint: "Ø 12.347 € netto · 13 Aufträge noch ohne Preis in Reonic" }
+        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.553.397 €", hint: "November abgeschlossen: 63.244 € · Dezember: 2 Aufträge (04.12., 07.12.)" },
+        { cls: "c2", label: "Rohertrag 2026", value: "1.545.099 €", hint: "61 % vom Umsatz · November: 155.057 €" },
+        { cls: "c4", label: "Aufträge 2026", value: "206", hint: "Ø 12.395 € netto · 13 Aufträge noch ohne Preis in Reonic" }
   ],
   umsatzSerien: [
     { name: "Umsatz (netto)", farbe: "var(--s1)" },
@@ -179,14 +179,14 @@ const DATA = {
     { label: "Sep", werte: [207, 121] },
     { label: "Okt", werte: [302, 190] },
     { label: "Nov", werte: [63, 155] },
-        { label: "Dez", werte: [7, 4], laufend: true }
+        { label: "Dez", werte: [30, 17], laufend: true }
   ],
   umsatzEinheit: "T€",
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
         { cls: "c1", label: "Angebote versendet", value: "44", hint: "KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 8" },
-        { cls: "c2", label: "Aufträge gewonnen", value: "13", hint: "2026 gesamt: 205" },
+        { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 206" },
         { cls: "c3", label: "Montagen abgeschlossen", value: "17", hint: "davon 2 am Do 10.12. · 1 am Mo 07.12. · 2 am Mi 02.12. · 1 am Di 01.12. · 1 am Do 26.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
   ],
@@ -213,15 +213,15 @@ const DATA = {
           status: "⚠️ Neue Woche, noch kein Angebot – die Linie steht bei 1,6" },
         { label: "Aufträge signiert – KW 51", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.2,
           status: "⚠️ Noch kein Auftrag in KW 51 – die Linie steht bei 1" },
-        { label: "Umsatz Dezember", ist: 7386, ziel: 250000, anzeige: "7.386 €", zielText: "/ 250 T€", soll: 0.45,
-          status: "⚠️ Dezember bei 7,4 T€ – die Linie steht schon bei 112,9 T€" },
-        { label: "Umsatz Jahresziel 2026", ist: 2531061, ziel: 3000000, anzeige: "2,53 Mio", zielText: "/ 3,0 Mio €", soll: 0.95,
-          status: "🎯 84 % vom Jahresziel – 329,2 T€ unter der goldenen Linie" }
+        { label: "Umsatz Dezember", ist: 29722, ziel: 250000, anzeige: "29.722 €", zielText: "/ 250 T€", soll: 0.45,
+          status: "⚠️ Dezember bei 29,7 T€ – die Linie steht bei 112,9 T€" },
+        { label: "Umsatz Jahresziel 2026", ist: 2553397, ziel: 3000000, anzeige: "2,55 Mio", zielText: "/ 3,0 Mio €", soll: 0.95,
+          status: "🎯 85 % vom Jahresziel – 306,9 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
-        "⚡ 205 Anlagen in 2026",
-      "🚀 Oktober: 302 T€ – bester Monat seit April"
+        "⚡ 206 Anlagen in 2026",
+        "🚀 Oktober: 302 T€ – bester Monat seit April"
     ]
   },
 
