@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "14.12.2026, 16:15 Uhr",
-  stand: "14.12.2026, 17:15 Uhr",
+  stand: "15.12.2026, 06:15 Uhr",
+  heute: "Dienstag, 15. Dezember 2026",
 
   umsatzKpis: [
         { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.553.397 €", hint: "November abgeschlossen: 63.244 € · Dezember: 2 Aufträge (04.12., 07.12.)" },
@@ -209,14 +209,14 @@ const DATA = {
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 51", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.2,
-          status: "⚠️ Neue Woche, noch kein Angebot – die Linie steht bei 1,6" },
-        { label: "Aufträge signiert – KW 51", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.2,
-          status: "⚠️ Noch kein Auftrag in KW 51 – die Linie steht bei 1" },
-        { label: "Umsatz Dezember", ist: 29722, ziel: 250000, anzeige: "29.722 €", zielText: "/ 250 T€", soll: 0.45,
-          status: "⚠️ Dezember bei 29,7 T€ – die Linie steht bei 112,9 T€" },
-        { label: "Umsatz Jahresziel 2026", ist: 2553397, ziel: 3000000, anzeige: "2,55 Mio", zielText: "/ 3,0 Mio €", soll: 0.95,
-          status: "🎯 85 % vom Jahresziel – 306,9 T€ unter der goldenen Linie" }
+        { label: "Angebote versendet – KW 51", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.4,
+          status: "⚠️ Zweiter Tag der Woche ohne Angebot – die Linie steht bei 3,2" },
+        { label: "Aufträge signiert – KW 51", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.4,
+          status: "⚠️ Noch kein Auftrag in KW 51 – die Linie steht bei 2" },
+        { label: "Umsatz Dezember", ist: 29722, ziel: 250000, anzeige: "29.722 €", zielText: "/ 250 T€", soll: 0.48,
+          status: "⚠️ Dezember bei 29,7 T€ – die Linie steht bei 121,0 T€" },
+        { label: "Umsatz Jahresziel 2026", ist: 2553397, ziel: 3000000, anzeige: "2,55 Mio", zielText: "/ 3,0 Mio €", soll: 0.96,
+          status: "🎯 85 % vom Jahresziel – 315,1 T€ unter der goldenen Linie" },
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -228,7 +228,7 @@ const DATA = {
   termineTabs: [
     {
       name: "Montageteam A",
-hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 3 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mo 14.–Di 15.12.", what: "Martin Zöberer – 1220 Wien", flag: "vorläufig" },
         { when: "Di 15.12.", what: "Kerstin Herrström – 1170 Wien", flag: "vorläufig" },
@@ -239,7 +239,7 @@ hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
     },
     {
       name: "Montageteam B",
-hinweis: "Montagen · 7 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 6 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mo 14.–Di 15.12.", what: "Christoph Liebert – 1220 Wien", flag: "vorläufig" },
         { when: "Mi 16.–Do 17.12.", what: "Benjamin Fetty – Schwechat", flag: "vorläufig" },
