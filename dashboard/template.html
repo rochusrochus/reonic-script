@@ -155,13 +155,13 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "16.12.2026, 07:15 Uhr",
+  stand: "16.12.2026, 08:15 Uhr",
   heute: "Mittwoch, 16. Dezember 2026",
 
   umsatzKpis: [
-        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.553.397 €", hint: "November abgeschlossen: 63.244 € · Dezember: 2 Aufträge (04.12., 07.12.)" },
-        { cls: "c2", label: "Rohertrag 2026", value: "1.545.099 €", hint: "61 % vom Umsatz · November: 155.057 €" },
-        { cls: "c4", label: "Aufträge 2026", value: "206", hint: "Ø 12.395 € netto · 13 Aufträge noch ohne Preis in Reonic" }
+        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.568.898 €", hint: "November abgeschlossen: 78.745 € · Dezember: 2 Aufträge (04.12., 07.12.)" },
+        { cls: "c2", label: "Rohertrag 2026", value: "1.554.410 €", hint: "61 % vom Umsatz · November: 164.368 €" },
+        { cls: "c4", label: "Aufträge 2026", value: "207", hint: "Ø 12.410 € netto · 13 Aufträge noch ohne Preis in Reonic" }
   ],
   umsatzSerien: [
     { name: "Umsatz (netto)", farbe: "var(--s1)" },
@@ -178,15 +178,15 @@ const DATA = {
     { label: "Aug", werte: [156, 93] },
     { label: "Sep", werte: [207, 121] },
     { label: "Okt", werte: [302, 190] },
-    { label: "Nov", werte: [63, 155] },
+    { label: "Nov", werte: [79, 164] },
         { label: "Dez", werte: [30, 17], laufend: true }
   ],
   umsatzEinheit: "T€",
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "48", hint: "KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 8 · KW 51: 4" },
-        { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 206" },
+        { cls: "c1", label: "Angebote versendet", value: "49", hint: "KW 47: 11 · KW 48: 14 · KW 49: 11 · KW 50: 8 · KW 51: 5" },
+        { cls: "c2", label: "Aufträge gewonnen", value: "15", hint: "2026 gesamt: 207" },
         { cls: "c3", label: "Montagen abgeschlossen", value: "17", hint: "davon 2 am Do 10.12. · 1 am Mo 07.12. · 2 am Mi 02.12. · 1 am Di 01.12. · 1 am Do 26.11." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
   ],
@@ -203,24 +203,24 @@ const DATA = {
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
-        { label: "KW 51", sub: "ab 14.12.", werte: [4, 0], laufend: true }
+        { label: "KW 51", sub: "ab 14.12.", werte: [5, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 51", ist: 4, ziel: 8, anzeige: "4", zielText: "/ 8", soll: 0.6,
-          status: "📈 4 von 8 – die Linie steht jetzt bei 4,8" },
+        { label: "Angebote versendet – KW 51", ist: 5, ziel: 8, anzeige: "5", zielText: "/ 8", soll: 0.6,
+          status: "🎯 5 von 8 – knapp über der Linie bei 4,8" },
         { label: "Aufträge signiert – KW 51", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.6,
           status: "⚠️ Noch kein Auftrag in KW 51 – die Linie steht bei 3" },
         { label: "Umsatz Dezember", ist: 29722, ziel: 250000, anzeige: "29.722 €", zielText: "/ 250 T€", soll: 0.52,
           status: "⚠️ Dezember bei 29,7 T€ – die Linie steht bei 129,0 T€" },
-        { label: "Umsatz Jahresziel 2026", ist: 2553397, ziel: 3000000, anzeige: "2,55 Mio", zielText: "/ 3,0 Mio €", soll: 0.96,
-          status: "🎯 85 % vom Jahresziel – 323,3 T€ unter der goldenen Linie" },
+        { label: "Umsatz Jahresziel 2026", ist: 2568898, ziel: 3000000, anzeige: "2,57 Mio", zielText: "/ 3,0 Mio €", soll: 0.96,
+          status: "🎯 86 % vom Jahresziel – 307,8 T€ unter der goldenen Linie" },
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
-        "⚡ 206 Anlagen in 2026",
+        "⚡ 207 Anlagen in 2026",
         "🚀 Oktober: 302 T€ – bester Monat seit April"
     ]
   },
