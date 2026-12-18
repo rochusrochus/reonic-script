@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "17.12.2026, 17:15 Uhr",
-  heute: "Donnerstag, 17. Dezember 2026",
+  stand: "18.12.2026, 06:15 Uhr",
+  heute: "Freitag, 18. Dezember 2026",
 
   umsatzKpis: [
         { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.585.110 €", hint: "November abgeschlossen: 78.745 € · Dezember: 3 Aufträge (04.12., 07.12., 16.12.)" },
@@ -185,9 +185,9 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "49", hint: "KW 47: 8 · KW 48: 14 · KW 49: 11 · KW 50: 8 · KW 51: 8" },
-        { cls: "c2", label: "Aufträge gewonnen", value: "15", hint: "2026 gesamt: 208" },
-        { cls: "c3", label: "Montagen abgeschlossen", value: "18", hint: "davon 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12. · 2 am Do 10.12. · 1 am Mo 07.12." },
+        { cls: "c1", label: "Angebote versendet", value: "47", hint: "KW 47: 6 · KW 48: 14 · KW 49: 11 · KW 50: 8 · KW 51: 8" },
+        { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 208" },
+        { cls: "c3", label: "Montagen abgeschlossen", value: "17", hint: "davon 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12. · 2 am Do 10.12. · 1 am Mo 07.12." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "1", hint: "1 am Mo 23.11." }
   ],
   auftragSerien: [
@@ -199,7 +199,7 @@ const DATA = {
     { label: "KW 44", sub: "ab 26.10.", werte: [7, 3] },
     { label: "KW 45", sub: "ab 02.11.", werte: [1, 0] },
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
-    { label: "KW 47", sub: "ab 17.11.", werte: [8, 5] },
+    { label: "KW 47", sub: "ab 18.11.", werte: [6, 4] },
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
@@ -209,14 +209,14 @@ const DATA = {
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 51", ist: 8, ziel: 8, anzeige: "8", zielText: "/ 8", soll: 0.8,
-          status: "🏆 Wochenziel erreicht – 8 Angebote, und der Freitag kommt noch" },
-        { label: "Aufträge signiert – KW 51", ist: 1, ziel: 5, anzeige: "1", zielText: "/ 5", soll: 0.8,
-          status: "⚠️ 1 von 5 – die Linie steht bei 4" },
-        { label: "Umsatz Dezember", ist: 45934, ziel: 250000, anzeige: "45.934 €", zielText: "/ 250 T€", soll: 0.548,
-          status: "⚠️ Dezember bei 45,9 T€ – die Linie steht bei 137,1 T€" },
-        { label: "Umsatz Jahresziel 2026", ist: 2585110, ziel: 3000000, anzeige: "2,59 Mio", zielText: "/ 3,0 Mio €", soll: 0.962,
-          status: "🎯 86 % vom Jahresziel – 299,8 T€ unter der goldenen Linie" }
+        { label: "Angebote versendet – KW 51", ist: 8, ziel: 8, anzeige: "8", zielText: "/ 8", soll: 1.0,
+          status: "🏆 Wochenziel erfüllt – 8 von 8 Angeboten" },
+        { label: "Aufträge signiert – KW 51", ist: 1, ziel: 5, anzeige: "1", zielText: "/ 5", soll: 1.0,
+          status: "⚠️ 1 von 5 – vier fehlen auf das Wochenziel" },
+        { label: "Umsatz Dezember", ist: 45934, ziel: 250000, anzeige: "45.934 €", zielText: "/ 250 T€", soll: 0.581,
+          status: "⚠️ Dezember bei 45,9 T€ – die Linie steht bei 145,2 T€" },
+        { label: "Umsatz Jahresziel 2026", ist: 2585110, ziel: 3000000, anzeige: "2,59 Mio", zielText: "/ 3,0 Mio €", soll: 0.964,
+          status: "🎯 86 % vom Jahresziel – 308,0 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -228,7 +228,7 @@ const DATA = {
   termineTabs: [
     {
       name: "Montageteam A",
-hinweis: "Montagen · 3 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Fr 18.12.", what: "Thomas Böck – Katzelsdorf", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Helga Ottendorfer – 1220 Wien", flag: "vorläufig" },
@@ -238,16 +238,16 @@ hinweis: "Montagen · 3 von 10 Arbeitstagen belegt",
     },
     {
       name: "Montageteam B",
-hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 3 von 10 Arbeitstagen belegt",
       termine: [
-        { when: "Mi 16.–Do 17.12.", what: "Benjamin Fetty – Schwechat", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Patrick Fercsak – 1210 Wien", flag: "vorläufig" },
-        { when: "Mi 23.12. 08:30", what: "Margarete Zodl – 1210 Wien", flag: "vorläufig" }
+        { when: "Mi 23.12. 08:30", what: "Margarete Zodl – 1210 Wien", flag: "vorläufig" },
+        { when: "Do 14.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" }
       ]
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 11 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 14 Termine in den nächsten 3 Wochen",
       termine: [
         { when: "Fr 18.12. 13:30", what: "Besichtigung Johannes Wiesbauer – Markersdorf" },
         { when: "Mo 21.12. 14:00", what: "Besichtigung Mathias Marian – Jois" },
