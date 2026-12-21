@@ -155,13 +155,13 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "18.12.2026, 17:15 Uhr",
-  heute: "Freitag, 18. Dezember 2026",
+  stand: "21.12.2026, 06:15 Uhr",
+  heute: "Montag, 21. Dezember 2026",
 
   umsatzKpis: [
-        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.585.110 €", hint: "November abgeschlossen: 78.745 € · Dezember: 3 Aufträge (04.12., 07.12., 16.12.)" },
-        { cls: "c2", label: "Rohertrag 2026", value: "1.565.302 €", hint: "61 % vom Umsatz · November: 164.368 €" },
-        { cls: "c4", label: "Aufträge 2026", value: "208", hint: "Ø 12.428 € netto · 13 Aufträge noch ohne Preis in Reonic" }
+        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.604.073 €", hint: "November abgeschlossen: 78.745 € · Dezember: 4 Aufträge (04.12., 07.12., 16.12., 20.12.)" },
+        { cls: "c2", label: "Rohertrag 2026", value: "1.576.017 €", hint: "61 % vom Umsatz · November: 164.368 €" },
+        { cls: "c4", label: "Aufträge 2026", value: "209", hint: "Ø 12.460 € netto · 13 Aufträge noch ohne Preis in Reonic" }
   ],
   umsatzSerien: [
     { name: "Umsatz (netto)", farbe: "var(--s1)" },
@@ -185,9 +185,9 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "49", hint: "KW 47: 6 · KW 48: 14 · KW 49: 11 · KW 50: 8 · KW 51: 10" },
-        { cls: "c2", label: "Aufträge gewonnen", value: "14", hint: "2026 gesamt: 208" },
-        { cls: "c3", label: "Montagen abgeschlossen", value: "18", hint: "davon 1 am Fr 18.12. · 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12. · 2 am Do 10.12." },
+        { cls: "c1", label: "Angebote versendet", value: "43", hint: "KW 48: 14 · KW 49: 11 · KW 50: 8 · KW 51: 10 · KW 52: 0" },
+        { cls: "c2", label: "Aufträge gewonnen", value: "12", hint: "2026 gesamt: 209" },
+        { cls: "c3", label: "Montagen abgeschlossen", value: "14", hint: "davon 1 am Fr 18.12. · 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12. · 2 am Do 10.12." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "2", hint: "1 am Fr 18.12. · 1 am Mo 23.11." }
   ],
   auftragSerien: [
@@ -195,32 +195,32 @@ const DATA = {
     { name: "Montagen abgeschlossen", farbe: "var(--s2)" }
   ],
   auftragWochen: [
-    { label: "KW 43", sub: "ab 19.10.", werte: [8, 7] },
     { label: "KW 44", sub: "ab 26.10.", werte: [7, 3] },
     { label: "KW 45", sub: "ab 02.11.", werte: [1, 0] },
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
-    { label: "KW 47", sub: "ab 18.11.", werte: [6, 4] },
+    { label: "KW 47", sub: "ab 21.11.", werte: [0, 0] },
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
-        { label: "KW 51", sub: "ab 14.12.", werte: [10, 5], laufend: true }
+        { label: "KW 51", sub: "ab 14.12.", werte: [10, 5] },
+        { label: "KW 52", sub: "ab 21.12.", werte: [0, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 51", ist: 10, ziel: 8, anzeige: "10", zielText: "/ 8", soll: 1.0,
-          status: "🏆 Wochenziel übertroffen – 10 von 8 Angeboten" },
-        { label: "Aufträge signiert – KW 51", ist: 1, ziel: 5, anzeige: "1", zielText: "/ 5", soll: 1.0,
-          status: "⚠️ 1 von 5 – vier fehlen auf das Wochenziel" },
-        { label: "Umsatz Dezember", ist: 45934, ziel: 250000, anzeige: "45.934 €", zielText: "/ 250 T€", soll: 0.581,
-          status: "⚠️ Dezember bei 45,9 T€ – die Linie steht bei 145,2 T€" },
-        { label: "Umsatz Jahresziel 2026", ist: 2585110, ziel: 3000000, anzeige: "2,59 Mio", zielText: "/ 3,0 Mio €", soll: 0.964,
-          status: "🎯 86 % vom Jahresziel – 308,0 T€ unter der goldenen Linie" }
+        { label: "Angebote versendet – KW 52", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.25,
+          status: "⚠️ Kurzwoche bis Do 24.12. – noch kein Angebot draußen" },
+        { label: "Aufträge signiert – KW 52", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.25,
+          status: "⚠️ Noch kein Auftrag in KW 52" },
+        { label: "Umsatz Dezember", ist: 64897, ziel: 250000, anzeige: "64.897 €", zielText: "/ 250 T€", soll: 0.677,
+          status: "⚠️ Dezember bei 64,9 T€ – die Linie steht bei 169,4 T€" },
+        { label: "Umsatz Jahresziel 2026", ist: 2604073, ziel: 3000000, anzeige: "2,60 Mio", zielText: "/ 3,0 Mio €", soll: 0.973,
+          status: "🎯 87 % vom Jahresziel – 313,7 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
-        "⚡ 208 Anlagen in 2026",
+        "⚡ 209 Anlagen in 2026",
         "🚀 Oktober: 302 T€ – bester Monat seit April"
     ]
   },
@@ -230,10 +230,11 @@ const DATA = {
       name: "Montageteam A",
 hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
       termine: [
-        { when: "Fr 18.12.", what: "Thomas Böck – Katzelsdorf", flag: "vorläufig" },
         { when: "Mo 21.–Di 22.12.", what: "Helga Ottendorfer – 1220 Wien", flag: "vorläufig" },
         { when: "Mo 04.–Di 05.01.", what: "Elfi Stark – Gerasdorf bei Wien", flag: "vorläufig" },
-        { when: "Do 07.01.", what: "Gerhard Leban – 1210 Wien", flag: "vorläufig" }
+        { when: "Do 07.01.", what: "Gerhard Leban – 1210 Wien", flag: "vorläufig" },
+        { when: "Mo 11.–Mi 13.01.", what: "Tanja Pfeil – Strasshof an der Nordbahn", flag: "vorläufig" },
+        { when: "Mo 11.–Mi 13.01.", what: "Leo Kiraly – Großwetzdorf", flag: "vorläufig" }
       ]
     },
     {
@@ -242,7 +243,9 @@ hinweis: "Montagen · 3 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mo 21.–Di 22.12.", what: "Patrick Fercsak – 1210 Wien", flag: "vorläufig" },
         { when: "Mi 23.12. 08:30", what: "Margarete Zodl – 1210 Wien", flag: "vorläufig" },
-        { when: "Do 14.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" }
+        { when: "Do 14.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" },
+        { when: "Mo 18.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" },
+        { when: "Di 19.–Mi 20.01.", what: "Gabriele Mayer – 1220 Wien", flag: "vorläufig" }
       ]
     },
     {
