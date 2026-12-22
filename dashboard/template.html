@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "21.12.2026, 17:15 Uhr",
-  heute: "Montag, 21. Dezember 2026",
+  stand: "22.12.2026, 07:15 Uhr",
+  heute: "Dienstag, 22. Dezember 2026",
 
   umsatzKpis: [
         { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.604.073 €", hint: "November abgeschlossen: 78.745 € · Dezember: 4 Aufträge (04.12., 07.12., 16.12., 20.12.)" },
@@ -198,7 +198,7 @@ const DATA = {
     { label: "KW 44", sub: "ab 26.10.", werte: [7, 3] },
     { label: "KW 45", sub: "ab 02.11.", werte: [1, 0] },
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
-    { label: "KW 47", sub: "ab 21.11.", werte: [0, 0] },
+    { label: "KW 47", sub: "ab 22.11.", werte: [0, 0] },
     { label: "KW 48", sub: "ab 23.11.", werte: [14, 3] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
@@ -209,14 +209,14 @@ const DATA = {
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 52", ist: 1, ziel: 8, anzeige: "1", zielText: "/ 8", soll: 0.25,
-          status: "⚠️ 1 von 8 – erstes Angebot der Kurzwoche ist raus" },
-        { label: "Aufträge signiert – KW 52", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.25,
+        { label: "Angebote versendet – KW 52", ist: 1, ziel: 8, anzeige: "1", zielText: "/ 8", soll: 0.5,
+          status: "⚠️ 1 von 8 – die Linie steht schon bei 4" },
+        { label: "Aufträge signiert – KW 52", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.5,
           status: "⚠️ Noch kein Auftrag in KW 52" },
-        { label: "Umsatz Dezember", ist: 64897, ziel: 250000, anzeige: "64.897 €", zielText: "/ 250 T€", soll: 0.677,
-          status: "⚠️ Dezember bei 64,9 T€ – die Linie steht bei 169,4 T€" },
-        { label: "Umsatz Jahresziel 2026", ist: 2604073, ziel: 3000000, anzeige: "2,60 Mio", zielText: "/ 3,0 Mio €", soll: 0.973,
-          status: "🎯 87 % vom Jahresziel – 313,7 T€ unter der goldenen Linie" }
+        { label: "Umsatz Dezember", ist: 64897, ziel: 250000, anzeige: "64.897 €", zielText: "/ 250 T€", soll: 0.71,
+          status: "⚠️ Dezember bei 64,9 T€ – die Linie steht bei 177,4 T€" },
+        { label: "Umsatz Jahresziel 2026", ist: 2604073, ziel: 3000000, anzeige: "2,60 Mio", zielText: "/ 3,0 Mio €", soll: 0.975,
+          status: "🎯 87 % vom Jahresziel – 321,8 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
@@ -239,7 +239,7 @@ hinweis: "Montagen · 4 von 10 Arbeitstagen belegt",
     },
     {
       name: "Montageteam B",
-hinweis: "Montagen · 3 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 2 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mo 21.–Di 22.12.", what: "Patrick Fercsak – 1210 Wien", flag: "vorläufig" },
         { when: "Mi 23.12. 08:30", what: "Margarete Zodl – 1210 Wien", flag: "vorläufig" },
@@ -250,7 +250,7 @@ hinweis: "Montagen · 3 von 10 Arbeitstagen belegt",
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 11 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 12 Termine in den nächsten 3 Wochen",
       termine: [
         { when: "Di 22.12. 08:30", what: "Besichtigung Volker Mittag – Pressbaum" },
         { when: "Di 22.12. 10:30", what: "Besichtigung Marcus Kriebel – Sankt Andrä-Wördern" },
