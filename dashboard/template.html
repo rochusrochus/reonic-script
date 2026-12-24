@@ -155,7 +155,7 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "24.12.2026, 08:15 Uhr",
+  stand: "24.12.2026, 09:15 Uhr",
   heute: "Donnerstag, 24. Dezember 2026",
 
   umsatzKpis: [
@@ -185,7 +185,7 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "43", hint: "KW 48: 11 · KW 49: 11 · KW 50: 8 · KW 51: 10 · KW 52: 3" },
+        { cls: "c1", label: "Angebote versendet", value: "44", hint: "KW 48: 11 · KW 49: 11 · KW 50: 8 · KW 51: 10 · KW 52: 4" },
         { cls: "c2", label: "Aufträge gewonnen", value: "10", hint: "2026 gesamt: 209" },
         { cls: "c3", label: "Montagen abgeschlossen", value: "16", hint: "2 am Mi 23.12. (Ottendorfer, Fercsak) · 1 am Fr 18.12. · 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "4", hint: "3 am Di 22.12. · 1 am Fr 18.12." }
@@ -203,14 +203,14 @@ const DATA = {
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
         { label: "KW 51", sub: "ab 14.12.", werte: [10, 5] },
-        { label: "KW 52", sub: "ab 21.12.", werte: [3, 2], laufend: true }
+        { label: "KW 52", sub: "ab 21.12.", werte: [4, 2], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 52", ist: 3, ziel: 8, anzeige: "3", zielText: "/ 8", soll: 1.0,
-          status: "⚠️ 3 von 8 – die Woche ist vorbei, 5 fehlen" },
+        { label: "Angebote versendet – KW 52", ist: 4, ziel: 8, anzeige: "4", zielText: "/ 8", soll: 1.0,
+          status: "⚠️ 4 von 8 – die Woche ist vorbei, 4 fehlen" },
         { label: "Aufträge signiert – KW 52", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 1.0,
           status: "⚠️ Kein Auftrag in KW 52 – das Wochenziel war 5" },
         { label: "Umsatz Dezember", ist: 64897, ziel: 250000, anzeige: "64.897 €", zielText: "/ 250 T€", soll: 0.774,
