@@ -155,13 +155,13 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "25.12.2026, 17:15 Uhr",
-  heute: "Freitag, 25. Dezember 2026",
+  stand: "28.12.2026, 06:15 Uhr",
+  heute: "Montag, 28. Dezember 2026",
 
   umsatzKpis: [
-        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.604.073 €", hint: "November abgeschlossen: 78.745 € · Dezember: 4 Aufträge (04.12., 07.12., 16.12., 20.12.)" },
-        { cls: "c2", label: "Rohertrag 2026", value: "1.576.017 €", hint: "61 % vom Umsatz · November: 164.368 €" },
-        { cls: "c4", label: "Aufträge 2026", value: "209", hint: "Ø 12.460 € netto · 13 Aufträge noch ohne Preis in Reonic" }
+        { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.605.407 €", hint: "November abgeschlossen: 78.745 € · Dezember: 5 Aufträge (04.12., 07.12., 16.12., 20.12., 22.12.)" },
+        { cls: "c2", label: "Rohertrag 2026", value: "1.577.253 €", hint: "61 % vom Umsatz · November: 164.368 €" },
+        { cls: "c4", label: "Aufträge 2026", value: "210", hint: "Ø 12.407 € netto · 13 Aufträge noch ohne Preis in Reonic" }
   ],
   umsatzSerien: [
     { name: "Umsatz (netto)", farbe: "var(--s1)" },
@@ -185,9 +185,9 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "43", hint: "KW 48: 9 · KW 49: 11 · KW 50: 8 · KW 51: 10 · KW 52: 5" },
-        { cls: "c2", label: "Aufträge gewonnen", value: "10", hint: "2026 gesamt: 209" },
-        { cls: "c3", label: "Montagen abgeschlossen", value: "16", hint: "2 am Mi 23.12. (Ottendorfer, Fercsak) · 1 am Fr 18.12. · 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12." },
+        { cls: "c1", label: "Angebote versendet", value: "35", hint: "KW 48: 1 · KW 49: 11 · KW 50: 8 · KW 51: 10 · KW 52: 5 · KW 53: 0" },
+        { cls: "c2", label: "Aufträge gewonnen", value: "8", hint: "2026 gesamt: 210" },
+        { cls: "c3", label: "Montagen abgeschlossen", value: "13", hint: "2 am Mi 23.12. (Ottendorfer, Fercsak) · 1 am Fr 18.12. · 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "4", hint: "3 am Di 22.12. · 1 am Fr 18.12." }
   ],
   auftragSerien: [
@@ -195,32 +195,32 @@ const DATA = {
     { name: "Montagen abgeschlossen", farbe: "var(--s2)" }
   ],
   auftragWochen: [
-    { label: "KW 44", sub: "ab 26.10.", werte: [7, 3] },
     { label: "KW 45", sub: "ab 02.11.", werte: [1, 0] },
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
     { label: "KW 47", sub: "ab 22.11.", werte: [0, 0] },
-    { label: "KW 48", sub: "ab 23.11.", werte: [9, 3] },
+    { label: "KW 48", sub: "ab 23.11.", werte: [1, 0] },
     { label: "KW 49", sub: "ab 30.11.", werte: [11, 3] },
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
         { label: "KW 51", sub: "ab 14.12.", werte: [10, 5] },
-        { label: "KW 52", sub: "ab 21.12.", werte: [5, 2], laufend: true }
+        { label: "KW 52", sub: "ab 21.12.", werte: [5, 2] },
+        { label: "KW 53", sub: "ab 28.12.", werte: [0, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 52", ist: 5, ziel: 8, anzeige: "5", zielText: "/ 8", soll: 1.0,
-          status: "⚠️ 5 von 8 – die Woche ist vorbei, 3 fehlen" },
-        { label: "Aufträge signiert – KW 52", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 1.0,
-          status: "⚠️ Kein Auftrag in KW 52 – das Wochenziel war 5" },
-        { label: "Umsatz Dezember", ist: 64897, ziel: 250000, anzeige: "64.897 €", zielText: "/ 250 T€", soll: 0.806,
-          status: "⚠️ Dezember bei 64,9 T€ – die Linie steht bei 201,6 T€" },
-        { label: "Umsatz Jahresziel 2026", ist: 2604073, ziel: 3000000, anzeige: "2,60 Mio", zielText: "/ 3,0 Mio €", soll: 0.984,
-          status: "🎯 87 % vom Jahresziel – 346,6 T€ unter der goldenen Linie" }
+        { label: "Angebote versendet – KW 53", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 0.25,
+          status: "⚠️ Noch kein Angebot in KW 53 – die Linie steht bei 2" },
+        { label: "Aufträge signiert – KW 53", ist: 0, ziel: 5, anzeige: "0", zielText: "/ 5", soll: 0.25,
+          status: "⚠️ Noch kein Auftrag in KW 53 – die Linie steht bei 1,3" },
+        { label: "Umsatz Dezember", ist: 66231, ziel: 250000, anzeige: "66.231 €", zielText: "/ 250 T€", soll: 0.903,
+          status: "⚠️ Dezember bei 66,2 T€ – die Linie steht bei 225,8 T€" },
+        { label: "Umsatz Jahresziel 2026", ist: 2605407, ziel: 3000000, anzeige: "2,61 Mio", zielText: "/ 3,0 Mio €", soll: 0.992,
+          status: "🎯 87 % vom Jahresziel – 369,9 T€ unter der goldenen Linie" }
     ],
     erfolge: [
       "🏆 Rekordmonat: April – 626 T€",
-        "⚡ 209 Anlagen in 2026",
+        "⚡ 210 Anlagen in 2026",
         "🚀 Oktober: 302 T€ – bester Monat seit April"
     ]
   },
@@ -243,12 +243,14 @@ hinweis: "Montagen · 0 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Do 14.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" },
         { when: "Mo 18.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" },
-        { when: "Di 19.–Mi 20.01.", what: "Gabriele Mayer – 1220 Wien", flag: "vorläufig" }
+        { when: "Di 19.–Mi 20.01.", what: "Gabriele Mayer – 1220 Wien", flag: "vorläufig" },
+        { when: "Mo 25.–Di 26.01.", what: "Thomas Stompe – 1130 Wien", flag: "vorläufig" },
+        { when: "Mo 25.–Mi 27.01.", what: "Michael Schilde – Perchtoldsdorf", flag: "vorläufig" }
       ]
     },
     {
       name: "Büro",
-      hinweis: "Besichtigungen · 13 Termine in den nächsten 3 Wochen",
+      hinweis: "Besichtigungen · 14 Termine in den nächsten 3 Wochen",
       termine: [
         { when: "Mo 04.01. 13:30", what: "Besichtigung Norbert Kovarik – Oeynhausen" },
         { when: "Mo 04.01. 15:30", what: "Besichtigung Darko Bunic – Vösendorf" },
