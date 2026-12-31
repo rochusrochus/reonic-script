@@ -155,7 +155,7 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "31.12.2026, 06:15 Uhr",
+  stand: "31.12.2026, 07:15 Uhr",
   heute: "Donnerstag, 31. Dezember 2026",
 
   umsatzKpis: [
@@ -185,7 +185,7 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "32", hint: "KW 49: 9 · KW 50: 8 · KW 51: 10 · KW 52: 5 · KW 53: 0" },
+        { cls: "c1", label: "Angebote versendet", value: "34", hint: "KW 49: 9 · KW 50: 8 · KW 51: 10 · KW 52: 5 · KW 53: 2" },
         { cls: "c2", label: "Aufträge gewonnen", value: "6", hint: "2026 gesamt: 211" },
         { cls: "c3", label: "Montagen abgeschlossen", value: "13", hint: "2 am Mi 23.12. (Ottendorfer, Fercsak) · 1 am Fr 18.12. · 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "4", hint: "3 am Di 22.12. · 1 am Fr 18.12." }
@@ -203,14 +203,14 @@ const DATA = {
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
         { label: "KW 51", sub: "ab 14.12.", werte: [10, 5] },
         { label: "KW 52", sub: "ab 21.12.", werte: [5, 2] },
-        { label: "KW 53", sub: "ab 28.12.", werte: [0, 0], laufend: true }
+        { label: "KW 53", sub: "ab 28.12.", werte: [2, 0], laufend: true }
   ],
 
   ziele: {
     sub: "Die goldene Linie zeigt, wo ihr heute stehen müsstet",
     items: [
-        { label: "Angebote versendet – KW 53", ist: 0, ziel: 8, anzeige: "0", zielText: "/ 8", soll: 1,
-          status: "⚠️ Noch kein Angebot in KW 53 – die Linie steht bei 8" },
+        { label: "Angebote versendet – KW 53", ist: 2, ziel: 8, anzeige: "2", zielText: "/ 8", soll: 1,
+          status: "⚠️ 2 von 8 Angeboten in KW 53 – die Linie steht bei 8" },
         { label: "Aufträge signiert – KW 53", ist: 1, ziel: 5, anzeige: "1", zielText: "/ 5", soll: 1,
           status: "⚠️ 1 Auftrag in KW 53 – die Linie steht bei 5" },
         { label: "Umsatz Dezember", ist: 85120, ziel: 250000, anzeige: "85.120 €", zielText: "/ 250 T€", soll: 1,
