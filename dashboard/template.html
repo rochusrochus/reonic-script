@@ -155,8 +155,8 @@
 <script>
 /* ==== DATA (wird von der Update-Routine ersetzt – nur diesen Block ändern) ==== */
 const DATA = {
-  stand: "31.12.2026, 17:15 Uhr",
-  heute: "Donnerstag, 31. Dezember 2026",
+  stand: "01.01.2027, 06:15 Uhr",
+  heute: "Freitag, 1. Jänner 2027",
 
   umsatzKpis: [
         { cls: "c1", label: "Umsatz 2026 (netto)", value: "2.624.296 €", hint: "November abgeschlossen: 78.745 € · Dezember: 6 Aufträge (04.12., 07.12., 16.12., 20.12., 22.12., 30.12.)" },
@@ -185,7 +185,7 @@ const DATA = {
 
   auftragSub: "Letzte 30 Tage – Aufträge aus der Reonic-API, übrige Werte aus Reonic-Benachrichtigungsmails (Näherung)",
   auftragKpis: [
-        { cls: "c1", label: "Angebote versendet", value: "34", hint: "KW 49: 9 · KW 50: 8 · KW 51: 10 · KW 52: 5 · KW 53: 2" },
+        { cls: "c1", label: "Angebote versendet", value: "29", hint: "KW 49: 4 · KW 50: 8 · KW 51: 10 · KW 52: 5 · KW 53: 2" },
         { cls: "c2", label: "Aufträge gewonnen", value: "6", hint: "2026 gesamt: 211" },
         { cls: "c3", label: "Montagen abgeschlossen", value: "13", hint: "2 am Mi 23.12. (Ottendorfer, Fercsak) · 1 am Fr 18.12. · 2 am Do 17.12. · 1 am Mi 16.12. · 1 am Di 15.12." },
     { cls: "c4", label: "Anfragen abgelehnt", value: "4", hint: "3 am Di 22.12. · 1 am Fr 18.12." }
@@ -199,7 +199,7 @@ const DATA = {
     { label: "KW 46", sub: "ab 09.11.", werte: [1, 5] },
     { label: "KW 47", sub: "ab 22.11.", werte: [0, 0] },
     { label: "KW 48", sub: "ab 23.11.", werte: [0, 0] },
-    { label: "KW 49", sub: "ab 30.11.", werte: [9, 3] },
+    { label: "KW 49", sub: "ab 30.11.", werte: [4, 3] },
         { label: "KW 50", sub: "ab 07.12.", werte: [8, 3] },
         { label: "KW 51", sub: "ab 14.12.", werte: [10, 5] },
         { label: "KW 52", sub: "ab 21.12.", werte: [5, 2] },
@@ -228,7 +228,7 @@ const DATA = {
   termineTabs: [
     {
       name: "Montageteam A",
-hinweis: "Montagen · 6 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 7 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Mo 04.–Di 05.01.", what: "Elfi Stark – Gerasdorf bei Wien", flag: "vorläufig" },
         { when: "Do 07.01.", what: "Gerhard Leban – 1210 Wien", flag: "vorläufig" },
@@ -239,7 +239,7 @@ hinweis: "Montagen · 6 von 10 Arbeitstagen belegt",
     },
     {
       name: "Montageteam B",
-hinweis: "Montagen · 1 von 10 Arbeitstagen belegt",
+hinweis: "Montagen · 2 von 10 Arbeitstagen belegt",
       termine: [
         { when: "Do 14.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" },
         { when: "Mo 18.01.", what: "Thomas Stompe – Strasshof an der Nordbahn", flag: "vorläufig" },
